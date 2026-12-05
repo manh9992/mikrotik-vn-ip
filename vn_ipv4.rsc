@@ -1,6 +1,6 @@
 # Script tự động cập nhật dải IP Việt Nam
 # Nguồn: RIPE NCC (stat.ripe.net)
-# Lần cập nhật cuối: 2026-12-03T19:09:58.341Z
+# Lần cập nhật cuối: 2026-12-05T00:23:05.121Z
 
 /ip firewall address-list remove [find list="vn_ipv4"]
 /ip firewall address-list
