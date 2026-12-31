@@ -1,10 +1,11 @@
 # Script tự động cập nhật dải IP Việt Nam
 # Nguồn: RIPE NCC (stat.ripe.net)
-# Lần cập nhật cuối: 2026-12-30T23:49:34.298Z
+# Lần cập nhật cuối: 2026-12-31T22:58:13.643Z
 
 /ip firewall address-list remove [find list="vn_ipv4"]
 /ip firewall address-list
 add list=vn_ipv4 address=1.52.0.0/14
+add list=vn_ipv4 address=2.152.112.0/20
 add list=vn_ipv4 address=14.0.16.0/20
 add list=vn_ipv4 address=14.160.0.0/11
 add list=vn_ipv4 address=14.224.0.0/11
@@ -1332,7 +1333,6 @@ add list=vn_ipv4 address=160.30.252.0/23
 add list=vn_ipv4 address=160.30.254.0/23
 add list=vn_ipv4 address=160.187.0.0/23
 add list=vn_ipv4 address=160.187.2.0/23
-add list=vn_ipv4 address=160.187.10.0/23
 add list=vn_ipv4 address=160.187.38.0/23
 add list=vn_ipv4 address=160.187.58.0/23
 add list=vn_ipv4 address=160.187.74.0/23
@@ -1341,7 +1341,6 @@ add list=vn_ipv4 address=160.187.88.0/23
 add list=vn_ipv4 address=160.187.90.0/23
 add list=vn_ipv4 address=160.187.94.0/24
 add list=vn_ipv4 address=160.187.104.0/23
-add list=vn_ipv4 address=160.187.114.0/23
 add list=vn_ipv4 address=160.187.120.0/23
 add list=vn_ipv4 address=160.187.122.0/23
 add list=vn_ipv4 address=160.187.146.0/23
